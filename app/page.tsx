@@ -137,7 +137,7 @@ export default function HomePage() {
                     <div className="rounded-[6px] border-2 border-ink bg-surface p-4 md:p-5">
                       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
                         <p className="label-mono text-ink">AI insight</p>
-                        <span className="rounded-[3px] border border-signal/30 bg-signal-soft px-2 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-[0.1em] text-signal-deep">
+                        <span className="rounded-[3px] border border-ink/30 bg-highlight-soft px-2 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-[0.1em] text-ink">
                           Action required
                         </span>
                       </div>
@@ -219,7 +219,7 @@ export default function HomePage() {
               />
               <div className="hidden pb-1 lg:block">
                 <span className="inline-flex items-center gap-2 rounded-[4px] border-2 border-ink bg-surface px-3 py-2 label-mono text-ink">
-                  <span className="size-1.5 rounded-full bg-forest" aria-hidden="true" />
+                  <span className="size-1.5 rounded-full border border-ink bg-highlight" aria-hidden="true" />
                   Connected by design
                 </span>
               </div>

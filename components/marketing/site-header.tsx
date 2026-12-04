@@ -34,7 +34,7 @@ export function SiteHeader() {
       <div className="hidden border-b border-ink/20 bg-bg-subtle sm:block">
         <div className="shell flex h-8 items-center justify-between gap-4">
           <p className="label-mono flex items-center gap-2 text-ink-soft">
-            <span className="size-1.5 rounded-full bg-forest" aria-hidden="true" />
+            <span className="size-1.5 rounded-full border border-ink bg-highlight" aria-hidden="true" />
             AI-powered PPE operations
           </p>
           <p className="label-mono hidden text-muted sm:block">

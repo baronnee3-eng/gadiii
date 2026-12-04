@@ -1,26 +1,25 @@
 @import "tailwindcss";
 
 :root {
-  /* Paper and ink */
-  --bg: #f2ede3;
-  --bg-subtle: #e9e2d3;
-  --surface: #fffcf5;
-  --surface-muted: #f6f1e7;
-  --ink: #121212;
-  --ink-soft: #37332c;
-  --muted: #6b6458;
+  /* Brushed steel and ink */
+  --bg: #d8dcdd;
+  --bg-subtle: #c4c9ca;
+  --surface: #f8f9f9;
+  --surface-muted: #e9ecec;
+  --ink: #111314;
+  --ink-soft: #2e3334;
+  --muted: #4a5152;
 
   /* Rules */
-  --line: rgba(18, 18, 18, 0.16);
-  --line-strong: #121212;
+  --line: rgba(17, 19, 20, 0.18);
+  --line-strong: #111314;
 
   /* Brand */
-  --highlight: #f2c14e;
-  --highlight-soft: #fbe7ac;
-  --signal: #b85d2c;
-  --signal-soft: #f7e2d3;
-  --signal-deep: #8f4320;
-  --forest: #2f6f58;
+  --highlight: #ffd23f;
+  --highlight-soft: #fff0bf;
+  --signal: #ffd23f;
+  --signal-soft: #fff0bf;
+  --signal-deep: #39403f;
   --danger: #a83a32;
 
   /* Form */
@@ -45,7 +44,6 @@
   --color-signal: var(--signal);
   --color-signal-soft: var(--signal-soft);
   --color-signal-deep: var(--signal-deep);
-  --color-forest: var(--forest);
   --color-danger: var(--danger);
   --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-condensed), "Arial Narrow", ui-sans-serif, sans-serif;
@@ -134,8 +132,8 @@
     135deg,
     transparent 0,
     transparent 11px,
-    rgba(255, 252, 245, 0.07) 11px,
-    rgba(255, 252, 245, 0.07) 12px
+    rgba(248, 249, 249, 0.08) 11px,
+    rgba(248, 249, 249, 0.08) 12px
   );
 }
 

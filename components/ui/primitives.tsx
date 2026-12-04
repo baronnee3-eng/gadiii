@@ -13,7 +13,7 @@ const variantClass: Record<ButtonVariant, string> = {
   ghost:
     "bg-transparent text-ink border-transparent hover:bg-surface-muted",
   inverse:
-    "bg-surface text-ink border-surface shadow-[2px_2px_0_rgba(255,252,245,0.32)] hover:shadow-[4px_4px_0_rgba(255,252,245,0.32)] hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none focus-visible:outline-highlight",
+    "bg-surface text-ink border-surface shadow-[2px_2px_0_rgba(248,249,249,0.32)] hover:shadow-[4px_4px_0_rgba(248,249,249,0.32)] hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none focus-visible:outline-highlight",
   dark:
     "bg-ink text-surface border-ink shadow-[2px_2px_0_var(--ink)] hover:shadow-[4px_4px_0_var(--ink)] hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 active:shadow-none",
 };
