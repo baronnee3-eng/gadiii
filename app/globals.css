@@ -2,24 +2,22 @@
 
 :root {
   /* Brushed steel and ink */
-  --bg: #d8dcdd;
-  --bg-subtle: #c4c9ca;
-  --surface: #f8f9f9;
-  --surface-muted: #e9ecec;
+  --bg: #b2b9bb;
+  --bg-subtle: #9fa6a8;
+  --surface: #e9eded;
+  --surface-muted: #d7dcdd;
   --ink: #111314;
-  --ink-soft: #2e3334;
-  --muted: #4a5152;
+  --ink-soft: #2a2f30;
+  --muted: #3b4243;
 
   /* Rules */
-  --line: rgba(17, 19, 20, 0.18);
+  --line: rgba(17, 19, 20, 0.22);
   --line-strong: #111314;
 
   /* Brand */
   --highlight: #ffd23f;
   --highlight-soft: #fff0bf;
-  --signal: #ffd23f;
-  --signal-soft: #fff0bf;
-  --signal-deep: #39403f;
+  --steel: #39403f;
   --danger: #a83a32;
 
   /* Form */
@@ -41,9 +39,7 @@
   --color-line-strong: var(--line-strong);
   --color-highlight: var(--highlight);
   --color-highlight-soft: var(--highlight-soft);
-  --color-signal: var(--signal);
-  --color-signal-soft: var(--signal-soft);
-  --color-signal-deep: var(--signal-deep);
+  --color-steel: var(--steel);
   --color-danger: var(--danger);
   --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-condensed), "Arial Narrow", ui-sans-serif, sans-serif;

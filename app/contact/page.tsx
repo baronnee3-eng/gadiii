@@ -38,18 +38,18 @@ const fieldClass =
 const steps = [
   {
     index: "01",
-    title: "Consultation-led demo",
-    text: "Product demonstrations are conducted by the Gadii team during scheduled consultations, not through public self-serve access.",
+    title: "Share your context",
+    text: "Sites, PPE categories, and the workflows you want to improve.",
   },
   {
     index: "02",
-    title: "What happens next",
-    text: "We review your request, confirm a suitable time, and prepare a walkthrough relevant to your sites and workflows.",
+    title: "We confirm a time",
+    text: "The Gadii team reviews your request and confirms a slot.",
   },
   {
     index: "03",
-    title: "After the consultation",
-    text: "Interested organisations can proceed to the paid Gadii offering and production onboarding.",
+    title: "Walk through Gadii",
+    text: "A tailored session, followed by next steps.",
   },
 ];
 
@@ -126,7 +126,7 @@ export default function ContactPage() {
       <main id="main" className="bg-bg">
         <section className="border-b-2 border-ink">
           <div className="shell pb-12 pt-10 md:pb-16 md:pt-14">
-            <SectionLabel index="01" label="Consultation" meta="Request a tailored walkthrough" />
+            <SectionLabel index="01" label="Consultation" meta="Request a tailored session" />
 
             <div className="grid gap-10 lg:grid-cols-[0.88fr_1.12fr] lg:gap-14">
               <div>
@@ -134,8 +134,8 @@ export default function ContactPage() {
                   Book a Gadii consultation.
                 </h1>
                 <p className="mt-6 max-w-xl text-base leading-relaxed text-ink-soft md:text-[1.0625rem]">
-                  Tell us about your organisation, PPE operations, and goals. The Gadii team will
-                  use this to prepare a tailored walkthrough during your scheduled consultation.
+                  Tell us about your organisation and PPE operations. We will use it to prepare your
+                  consultation.
                 </p>
 
                 <div className="mt-9 grid gap-3 sm:grid-cols-2">
@@ -150,7 +150,7 @@ export default function ContactPage() {
                     <Users size={17} strokeWidth={1.9} aria-hidden="true" />
                     <p className="mt-3 text-sm font-bold text-ink">Meet the team</p>
                     <p className="mt-1 text-xs leading-relaxed text-ink-soft">
-                      The walkthrough is led by people who know the product.
+                      Led by the Gadii team.
                     </p>
                   </div>
                 </div>
@@ -172,7 +172,7 @@ export default function ContactPage() {
               <div className="card overflow-hidden">
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b-2 border-ink bg-bg-subtle px-5 py-3">
                   <span className="label-mono text-ink">Consultation request</span>
-                  <span className="label-mono text-muted">* Required</span>
+                  <span className="label-mono text-ink-soft">* Required</span>
                 </div>
 
                 <div className="p-5 md:p-7">
@@ -183,9 +183,8 @@ export default function ContactPage() {
                       </span>
                       <h2 className="mt-5 text-[1.8rem] leading-[0.95]">Request received.</h2>
                       <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-soft">
-                        Thanks, {form.name.split(" ")[0] || "there"}. Your request for a Gadii
-                        consultation has been recorded. The Gadii team will follow up to confirm a
-                        suitable time and prepare the walkthrough.
+                        Thanks, {form.name.split(" ")[0] || "there"}. Your request has been recorded.
+                        The Gadii team will follow up to confirm a suitable time.
                       </p>
 
                       <div className="mt-6 space-y-2.5 rounded-[6px] border-2 border-ink/15 bg-bg/60 p-4 text-sm text-ink-soft">
@@ -202,11 +201,6 @@ export default function ContactPage() {
                           <span className="mt-1 block font-semibold text-ink">{form.interest}</span>
                         </p>
                       </div>
-
-                      <p className="mt-4 text-xs leading-relaxed text-muted">
-                        Demo access is provided during the consultation by the Gadii team.
-                        Submitting this form does not unlock the product demo.
-                      </p>
 
                       <div className="mt-6">
                         <Button
@@ -255,11 +249,6 @@ export default function ContactPage() {
                       </div>
 
                       {error ? <p className="text-sm font-semibold text-danger" role="status">{error}</p> : null}
-
-                      <p className="text-xs leading-relaxed text-muted">
-                        By submitting, you’re requesting a consultation. The Gadii team will confirm
-                        timing; no product demo is unlocked automatically.
-                      </p>
 
                       <Button type="submit" className="w-full sm:w-auto">
                         Request consultation

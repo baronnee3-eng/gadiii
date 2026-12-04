@@ -17,8 +17,7 @@ export function SiteFooter() {
           <div>
             <BrandMark />
             <p className="mt-6 max-w-md text-sm leading-relaxed text-ink-soft">
-              PPE management and operational intelligence for organisations that need clear records,
-              timely action, and accountable operations.
+              PPE management and operational intelligence for accountable operations.
             </p>
             <div className="mt-7">
               <ButtonLink href="/contact" size="sm">Book a consultation</ButtonLink>
@@ -26,7 +25,7 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <p className="label-mono mb-5 text-muted">Product</p>
+            <p className="label-mono mb-5 text-ink-soft">Product</p>
             <ul className="space-y-3 text-sm font-medium text-ink-soft">
               {productLinks.map((link) => (
                 <li key={link.label}>
@@ -39,7 +38,7 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <p className="label-mono mb-5 text-muted">Contact</p>
+            <p className="label-mono mb-5 text-ink-soft">Contact</p>
             <ul className="space-y-3 text-sm font-medium text-ink-soft">
               <li>
                 <Link href="/contact" className="transition-colors hover:text-ink">
@@ -48,22 +47,19 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link href="/demo" className="transition-colors hover:text-ink">
-                  About our demo process
+                  How consultations work
                 </Link>
               </li>
             </ul>
-            <p className="mt-6 max-w-xs text-xs leading-relaxed text-muted">
-              Product demonstrations are conducted by the Gadii team during scheduled consultations.
-            </p>
           </div>
         </div>
       </div>
 
       <div className="border-t border-ink/20">
-        <div className="shell flex flex-col gap-2 py-4 text-xs text-muted md:flex-row md:items-center md:justify-between">
+        <div className="shell flex flex-col gap-2 py-4 text-xs text-ink-soft md:flex-row md:items-center md:justify-between">
           <p>© 2026 {site.name}. All rights reserved.</p>
           <p className="font-mono text-[10px] uppercase tracking-[0.12em]">
-            Illustrative interface data is synthetic
+            Interface data is synthetic
           </p>
         </div>
       </div>

@@ -105,7 +105,7 @@ export function SectionHeading({
   return (
     <div className={`max-w-3xl ${className}`.trim()}>
       {eyebrow ? (
-        <p className={`label-mono mb-4 ${dark ? "text-surface/60" : "text-signal-deep"}`}>{eyebrow}</p>
+        <p className={`label-mono mb-4 ${dark ? "text-surface/60" : "text-steel"}`}>{eyebrow}</p>
       ) : null}
       <h2 className={`text-[clamp(2rem,4.4vw,3.5rem)] leading-[0.95] ${dark ? "text-surface" : "text-ink"}`}>
         {title}
@@ -130,7 +130,7 @@ export function BrandMark({ showSubline = true }: { showSubline?: boolean }) {
           {site.name}
         </span>
         {showSubline ? (
-          <span className="mt-1 font-mono text-[9px] font-semibold uppercase leading-none tracking-[0.16em] text-muted">
+          <span className="mt-1 font-mono text-[9px] font-semibold uppercase leading-none tracking-[0.16em] text-ink-soft">
             PPE operations
           </span>
         ) : null}

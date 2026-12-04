@@ -31,18 +31,6 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50">
-      <div className="hidden border-b border-ink/20 bg-bg-subtle sm:block">
-        <div className="shell flex h-8 items-center justify-between gap-4">
-          <p className="label-mono flex items-center gap-2 text-ink-soft">
-            <span className="size-1.5 rounded-full border border-ink bg-highlight" aria-hidden="true" />
-            AI-powered PPE operations
-          </p>
-          <p className="label-mono hidden text-muted sm:block">
-            Consultation-led · No self-serve demo
-          </p>
-        </div>
-      </div>
-
       <div className="border-b-2 border-ink bg-bg/95 backdrop-blur-sm">
         <div className="shell flex h-[76px] items-center justify-between gap-6">
           <BrandMark />

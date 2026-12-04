@@ -2,7 +2,6 @@ import {
   ArrowRight,
   BarChart3,
   Boxes,
-  Check,
   ClipboardCheck,
   FileSearch,
   MessageSquareText,
@@ -68,9 +67,6 @@ export default function HomePage() {
                   <span className="rounded-[4px] border-2 border-ink bg-highlight px-2.5 py-1 font-mono text-[10px] font-semibold uppercase tracking-[0.12em] text-ink">
                     AI-powered PPE management
                   </span>
-                  <span className="rounded-[4px] border border-ink/25 bg-surface px-2.5 py-1 font-mono text-[10px] font-semibold uppercase tracking-[0.12em] text-muted">
-                    Operational intelligence
-                  </span>
                 </div>
                 <h1 className="mt-7 text-[clamp(2.5rem,6.35vw,5.5rem)] leading-[0.88] tracking-[-0.03em] animate-rise max-[380px]:text-[2.2rem]">
                   <span className="block">PPE operations,</span>
@@ -81,9 +77,8 @@ export default function HomePage() {
 
               <div className="flex flex-col gap-6 lg:pb-1">
                 <p className="max-w-lg text-base leading-relaxed text-ink-soft md:text-[1.0625rem]">
-                  Gadii is an AI-powered PPE management platform that helps organisations
-                  intelligently manage protective equipment, monitor inventory, analyse usage
-                  and make better operational decisions.
+                  Gadii connects PPE inventory, allocation, inspections, and procurement in one
+                  operational record, with AI that helps teams see risk earlier.
                 </p>
                 <div className="flex flex-col gap-3 sm:flex-row">
                   <ButtonLink href="/contact">
@@ -92,14 +87,6 @@ export default function HomePage() {
                   <ButtonLink href="/#intelligence" variant="secondary">
                     Explore AI capabilities
                   </ButtonLink>
-                </div>
-                <div className="flex items-start gap-3 border-t border-ink/20 pt-4">
-                  <span className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-[3px] border border-ink bg-surface" aria-hidden="true">
-                    <Check size={12} strokeWidth={3} />
-                  </span>
-                  <p className="text-xs leading-relaxed text-muted">
-                    Demos are tailored and conducted by the Gadii team during a scheduled consultation.
-                  </p>
                 </div>
               </div>
             </div>
@@ -112,7 +99,7 @@ export default function HomePage() {
                     <span className="size-2.5 rounded-full border-2 border-ink bg-highlight" aria-hidden="true" />
                     <span className="label-mono text-ink">Gadii / operations specimen</span>
                   </div>
-                  <span className="label-mono text-muted">Illustrative interface · synthetic data</span>
+                  <span className="label-mono text-ink-soft">Synthetic data</span>
                 </div>
 
                 <div className="bg-surface p-4 md:p-5">
@@ -174,9 +161,6 @@ export default function HomePage() {
                   </div>
                 </div>
               </div>
-              <p className="mt-3 text-right font-mono text-[10px] uppercase tracking-[0.1em] text-muted">
-                Specimen only. Gadii is demonstrated live during consultation.
-              </p>
             </div>
           </div>
         </section>
@@ -189,13 +173,13 @@ export default function HomePage() {
               <SectionHeading
                 eyebrow="Where PPE operations break down"
                 title="The gaps between tools become the risk."
-                description="The issue is rarely a lack of effort. It is missing visibility: stock, people, inspections, and purchasing decisions living in different places."
+                description="Stock, people, inspections, and purchasing live in different places."
               />
               <div className="grid gap-x-10 sm:grid-cols-2">
                 {problems.map((item) => (
                   <div key={item.title} className="border-t border-ink/20 py-5">
                     <div className="flex items-start gap-3">
-                      <span className="mt-1.5 size-2 shrink-0 rounded-[1px] border border-ink bg-signal" aria-hidden="true" />
+                      <span className="mt-1.5 size-2 shrink-0 rounded-[1px] border border-ink bg-highlight" aria-hidden="true" />
                       <div>
                         <h3 className="text-[15px] font-bold leading-snug text-ink">{item.title}</h3>
                         <p className="mt-1.5 text-sm leading-relaxed text-muted">{item.text}</p>
@@ -215,7 +199,7 @@ export default function HomePage() {
             <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
               <SectionHeading
                 title="One operational record for the PPE lifecycle."
-                description="From receiving stock to retirement, every action leaves a traceable record. Modules share data instead of creating another silo."
+                description="Every action is traceable, and modules share the same data."
               />
               <div className="hidden pb-1 lg:block">
                 <span className="inline-flex items-center gap-2 rounded-[4px] border-2 border-ink bg-surface px-3 py-2 label-mono text-ink">
@@ -258,7 +242,7 @@ export default function HomePage() {
               <SectionHeading
                 dark
                 title="Operational intelligence built into every decision."
-                description="Gadii uses AI to help teams monitor stock, understand usage, detect exceptions, and plan replenishment. Insights support operational decisions while your team retains control over approvals and actions."
+                description="AI monitors stock, usage, exceptions, and replenishment. Your team keeps control of approvals."
               />
               <div className="rounded-[10px] border-2 border-surface/25 bg-surface/5 p-5 md:p-6">
                 <p className="font-serif text-[1.55rem] italic leading-snug text-surface/90">
@@ -300,7 +284,7 @@ export default function HomePage() {
               <SectionHeading
                 eyebrow="Where Gadii fits"
                 title="Built for operations where PPE is not optional."
-                description="The platform is configurable across industries, with initial validation focused on manufacturing and construction environments."
+                description="Configurable across industries. Initially validated in manufacturing and construction."
               />
               <div className="grid gap-4 sm:grid-cols-2">
                 {industries.map((industry) => (
@@ -317,16 +301,15 @@ export default function HomePage() {
         {/* Consultation */}
         <section className="section-pad bg-bg">
           <div className="shell">
-            <SectionLabel index="05" label="Consultation" meta="Tailored walkthrough" />
+            <SectionLabel index="05" label="Consultation" meta="Tailored session" />
             <div className="grid gap-5 lg:grid-cols-2">
               <div className="card relative overflow-hidden bg-highlight p-7 md:p-9">
-                <p className="label-mono text-ink/70">Consultation-led demo</p>
+                <p className="label-mono text-ink/70">What to expect</p>
                 <h2 className="mt-5 max-w-md text-[clamp(1.9rem,3.4vw,2.9rem)] leading-[0.95]">
                   See Gadii in the context of your operation.
                 </h2>
                 <p className="mt-5 max-w-md text-sm leading-relaxed text-ink-soft">
-                  Our team walks you through the platform during a scheduled consultation, tailored
-                  to your sites, workflows, and PPE challenges. No public sandbox required.
+                  A scheduled session, tailored to your sites, workflows, and PPE challenges.
                 </p>
                 <div className="mt-7">
                   <ButtonLink
@@ -346,8 +329,8 @@ export default function HomePage() {
                     Evaluate, then move to production.
                   </h2>
                   <p className="mt-5 max-w-md text-sm leading-relaxed text-surface/65">
-                    After the consultation, interested organisations can proceed to a paid Gadii
-                    workspace configured for their teams, sites, and approval flows.
+                    After the consultation, move to a paid workspace configured for your teams,
+                    sites, and approval flows.
                   </p>
                   <div className="mt-7">
                     <ButtonLink href="/#intelligence" variant="inverse">
