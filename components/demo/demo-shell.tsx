@@ -16,7 +16,7 @@ const steps = [
   },
   {
     index: "03",
-    title: "Walk through Gadii",
+    title: "Walk through Gadiii",
     text: "A tailored session, then clear next steps.",
   },
 ];
@@ -33,7 +33,7 @@ export function DemoShell() {
             <div className="grid gap-10 lg:grid-cols-[1.08fr_0.92fr] lg:gap-14">
               <div>
                 <h1 className="max-w-[15ch] text-[clamp(2.5rem,5.2vw,4.4rem)] leading-[0.9] tracking-[-0.03em]">
-                  See Gadii in a guided consultation.
+                  See Gadiii in a guided consultation.
                 </h1>
                 <p className="mt-6 max-w-xl text-base leading-relaxed text-ink-soft md:text-[1.0625rem]">
                   A session built around your PPE workflows, sites, and priorities.

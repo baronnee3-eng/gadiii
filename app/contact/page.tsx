@@ -44,11 +44,11 @@ const steps = [
   {
     index: "02",
     title: "We confirm a time",
-    text: "The Gadii team reviews your request and confirms a slot.",
+    text: "The Gadiii team reviews your request and confirms a slot.",
   },
   {
     index: "03",
-    title: "Walk through Gadii",
+    title: "Walk through Gadiii",
     text: "A tailored session, followed by next steps.",
   },
 ];
@@ -131,7 +131,7 @@ export default function ContactPage() {
             <div className="grid gap-10 lg:grid-cols-[0.88fr_1.12fr] lg:gap-14">
               <div>
                 <h1 className="max-w-[13ch] text-[clamp(2.5rem,5.2vw,4.4rem)] leading-[0.9] tracking-[-0.03em]">
-                  Book a Gadii consultation.
+                  Book a Gadiii consultation.
                 </h1>
                 <p className="mt-6 max-w-xl text-base leading-relaxed text-ink-soft md:text-[1.0625rem]">
                   Tell us about your organisation and PPE operations. We will use it to prepare your
@@ -150,7 +150,7 @@ export default function ContactPage() {
                     <Users size={17} strokeWidth={1.9} aria-hidden="true" />
                     <p className="mt-3 text-sm font-bold text-ink">Meet the team</p>
                     <p className="mt-1 text-xs leading-relaxed text-ink-soft">
-                      Led by the Gadii team.
+                      Led by the Gadiii team.
                     </p>
                   </div>
                 </div>
@@ -184,7 +184,7 @@ export default function ContactPage() {
                       <h2 className="mt-5 text-[1.8rem] leading-[0.95]">Request received.</h2>
                       <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-soft">
                         Thanks, {form.name.split(" ")[0] || "there"}. Your request has been recorded.
-                        The Gadii team will follow up to confirm a suitable time.
+                        The Gadiii team will follow up to confirm a suitable time.
                       </p>
 
                       <div className="mt-6 space-y-2.5 rounded-[6px] border-2 border-ink/15 bg-bg/60 p-4 text-sm text-ink-soft">

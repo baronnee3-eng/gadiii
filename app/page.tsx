@@ -77,7 +77,7 @@ export default function HomePage() {
 
               <div className="flex flex-col gap-6 lg:pb-1">
                 <p className="max-w-lg text-base leading-relaxed text-ink-soft md:text-[1.0625rem]">
-                  Gadii connects PPE inventory, allocation, inspections, and procurement in one
+                  Gadiii connects PPE inventory, allocation, inspections, and procurement in one
                   operational record, with AI that helps teams see risk earlier.
                 </p>
                 <div className="flex flex-col gap-3 sm:flex-row">
@@ -97,7 +97,7 @@ export default function HomePage() {
                 <div className="stripes flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-b-2 border-ink bg-bg-subtle px-4 py-2.5">
                   <div className="flex items-center gap-2.5">
                     <span className="size-2.5 rounded-full border-2 border-ink bg-highlight" aria-hidden="true" />
-                    <span className="label-mono text-ink">Gadii / operations specimen</span>
+                    <span className="label-mono text-ink">Gadiii / operations specimen</span>
                   </div>
                   <span className="label-mono text-ink-soft">Synthetic data</span>
                 </div>
@@ -282,7 +282,7 @@ export default function HomePage() {
             <SectionLabel index="04" label="Industries" meta="Configurable deployment" />
             <div className="grid gap-10 lg:grid-cols-[0.82fr_1.18fr] lg:gap-16">
               <SectionHeading
-                eyebrow="Where Gadii fits"
+                eyebrow="Where Gadiii fits"
                 title="Built for operations where PPE is not optional."
                 description="Configurable across industries. Initially validated in manufacturing and construction."
               />
@@ -306,7 +306,7 @@ export default function HomePage() {
               <div className="card relative overflow-hidden bg-highlight p-7 md:p-9">
                 <p className="label-mono text-ink/70">What to expect</p>
                 <h2 className="mt-5 max-w-md text-[clamp(1.9rem,3.4vw,2.9rem)] leading-[0.95]">
-                  See Gadii in the context of your operation.
+                  See Gadiii in the context of your operation.
                 </h2>
                 <p className="mt-5 max-w-md text-sm leading-relaxed text-ink-soft">
                   A scheduled session, tailored to your sites, workflows, and PPE challenges.

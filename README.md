@@ -1,6 +1,6 @@
-# Gadii (working name)
+# Gadiii (working name)
 
-AI-powered PPE management platform, based on the provided PRD. Gadii is presented as a
+AI-powered PPE management platform, based on the provided PRD. Gadiii is presented as a
 consultation-led product: there is no public self-serve demo.
 
 ## What's included

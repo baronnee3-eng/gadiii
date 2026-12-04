@@ -1,6 +1,6 @@
 ﻿export const site = {
-  name: "Gadii",
-  shortName: "Gadii",
+  name: "Gadiii",
+  shortName: "Gadiii",
   tagline: "AI-powered PPE management for operational control.",
   description:
     "AI-powered PPE management for inventory, allocation, inspections, procurement, reporting, and operational risk.",
