@@ -42,7 +42,7 @@ export function SiteFooter() {
             <ul className="space-y-3 text-sm font-medium text-ink-soft">
               <li>
                 <Link href="/contact" className="transition-colors hover:text-ink">
-                  Request a walkthrough
+                  Contact the team
                 </Link>
               </li>
               <li>

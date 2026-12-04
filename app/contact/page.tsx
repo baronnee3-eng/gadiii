@@ -126,7 +126,7 @@ export default function ContactPage() {
       <main id="main" className="bg-bg">
         <section className="border-b-2 border-ink">
           <div className="shell pb-12 pt-10 md:pb-16 md:pt-14">
-            <SectionLabel index="01" label="Consultation" meta="Request a tailored session" />
+            <SectionLabel index="01" label="Consultation" />
 
             <div className="grid gap-10 lg:grid-cols-[0.88fr_1.12fr] lg:gap-14">
               <div>

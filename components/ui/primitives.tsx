@@ -64,39 +64,32 @@ export function ButtonLink({
 export function SectionLabel({
   index,
   label,
-  meta,
   dark = false,
 }: {
   index: string;
   label: string;
-  meta?: string;
   dark?: boolean;
 }) {
   return (
     <div
-      className={`mb-8 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-b pb-3 ${
+      className={`mb-8 flex items-center gap-3 border-b pb-3 ${
         dark ? "border-surface/25" : "border-ink/25"
       }`}
     >
-      <div className="flex items-center gap-3">
-        <span className="grid h-6 min-w-6 place-items-center rounded-[3px] border-2 border-ink bg-highlight px-1 font-mono text-[10px] font-semibold tabular-nums text-ink">
-          {index}
-        </span>
-        <span className={`label-mono ${dark ? "text-surface/75" : "text-ink"}`}>{label}</span>
-      </div>
-      {meta ? <span className={`label-mono ${dark ? "text-surface/60" : "text-muted"}`}>{meta}</span> : null}
+      <span className="grid h-6 min-w-6 place-items-center rounded-[3px] border-2 border-ink bg-highlight px-1 font-mono text-[10px] font-semibold tabular-nums text-ink">
+        {index}
+      </span>
+      <span className={`label-mono ${dark ? "text-surface/75" : "text-ink"}`}>{label}</span>
     </div>
   );
 }
 
 export function SectionHeading({
-  eyebrow,
   title,
   description,
   className = "",
   dark = false,
 }: {
-  eyebrow?: string;
   title: string;
   description?: string;
   className?: string;
@@ -104,9 +97,6 @@ export function SectionHeading({
 }) {
   return (
     <div className={`max-w-3xl ${className}`.trim()}>
-      {eyebrow ? (
-        <p className={`label-mono mb-4 ${dark ? "text-surface/60" : "text-steel"}`}>{eyebrow}</p>
-      ) : null}
       <h2 className={`text-[clamp(2rem,4.4vw,3.5rem)] leading-[0.95] ${dark ? "text-surface" : "text-ink"}`}>
         {title}
       </h2>

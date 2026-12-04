@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import { SiteHeader } from "@/components/marketing/site-header";
 import { SiteFooter } from "@/components/marketing/site-footer";
+import { InventoryPreview } from "@/components/marketing/inventory-preview";
 import {
   ButtonLink,
   SectionHeading,
@@ -36,12 +37,12 @@ const modules = [
 ];
 
 const aiCapabilities = [
-  { tag: "Inventory", icon: Boxes, title: "Intelligent inventory management", text: "Keep stock, allocation, and movement records connected so teams can act from a current operational picture." },
-  { tag: "Analysis", icon: BarChart3, title: "Stock monitoring & usage analysis", text: "Track consumption patterns across sites and categories to understand where PPE demand is changing." },
-  { tag: "Requests", icon: MessageSquareText, title: "PPE request analysis", text: "Review request patterns and approval context to identify bottlenecks, urgency, and recurring demand." },
-  { tag: "Forecast", icon: FileSearch, title: "Predictive stock insights", text: "Surface depletion risk early using historical usage, minimum levels, and operational activity." },
-  { tag: "Replenish", icon: Truck, title: "Replenishment recommendations", text: "Prepare reorder suggestions with supporting context for procurement teams to review and approve." },
-  { tag: "Exceptions", icon: ShieldCheck, title: "Alerts & exception detection", text: "Flag anomalies, overdue inspections, and unusual usage so issues are addressed before they escalate." },
+  { icon: Boxes, title: "Intelligent inventory management", text: "Keep stock, allocation, and movement records connected so teams can act from a current operational picture." },
+  { icon: BarChart3, title: "Stock monitoring & usage analysis", text: "Track consumption patterns across sites and categories to understand where PPE demand is changing." },
+  { icon: MessageSquareText, title: "PPE request analysis", text: "Review request patterns and approval context to identify bottlenecks, urgency, and recurring demand." },
+  { icon: FileSearch, title: "Predictive stock insights", text: "Surface depletion risk early using historical usage, minimum levels, and operational activity." },
+  { icon: Truck, title: "Replenishment recommendations", text: "Prepare reorder suggestions with supporting context for procurement teams to review and approve." },
+  { icon: ShieldCheck, title: "Alerts & exception detection", text: "Flag anomalies, overdue inspections, and unusual usage so issues are addressed before they escalate." },
 ];
 
 const industries = [
@@ -91,76 +92,9 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Operational intelligence specimen */}
+            {/* Live inventory preview */}
             <div className="mt-12 md:mt-16">
-              <div className="overflow-hidden rounded-[10px] border-2 border-ink bg-surface shadow-[6px_6px_0_var(--ink)]">
-                <div className="stripes flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-b-2 border-ink bg-bg-subtle px-4 py-2.5">
-                  <div className="flex items-center gap-2.5">
-                    <span className="size-2.5 rounded-full border-2 border-ink bg-highlight" aria-hidden="true" />
-                    <span className="label-mono text-ink">Gadiii / operations specimen</span>
-                  </div>
-                  <span className="label-mono text-ink-soft">Synthetic data</span>
-                </div>
-
-                <div className="bg-surface p-4 md:p-5">
-                  <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
-                    {[
-                      ["Available stock", "12,482", "Across 4 warehouses"],
-                      ["Pending requests", "18", "6 awaiting approval"],
-                      ["Overdue inspections", "7", "2 critical assets"],
-                      ["Replacement risk", "24", "Next 30 days"],
-                    ].map(([label, value, note]) => (
-                      <div key={label} className="rounded-[6px] border-2 border-ink/15 bg-bg/60 p-4">
-                        <p className="label-mono text-[10px] text-muted">{label}</p>
-                        <p className="mt-2 font-display text-[2rem] font-bold leading-none tracking-[-0.02em] tabular-nums">
-                          {value}
-                        </p>
-                        <p className="mt-2 text-xs leading-snug text-muted">{note}</p>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="mt-3 grid gap-3 lg:grid-cols-[1.45fr_1fr]">
-                    <div className="rounded-[6px] border-2 border-ink bg-surface p-4 md:p-5">
-                      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-                        <p className="label-mono text-ink">AI insight</p>
-                        <span className="rounded-[3px] border border-ink/30 bg-highlight-soft px-2 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-[0.1em] text-ink">
-                          Action required
-                        </span>
-                      </div>
-                      <p className="max-w-2xl text-sm leading-relaxed text-ink-soft md:text-[15px]">
-                        Safety gloves at Ogun Production Facility are being consumed 34% faster
-                        than the 90-day average. At the current rate, available stock may fall below
-                        the minimum threshold within 12 days.
-                      </p>
-                      <div className="mt-4 flex flex-wrap gap-2">
-                        <span className="rounded-[3px] border border-ink/20 bg-bg px-2 py-1 font-mono text-[10px] uppercase tracking-[0.08em] text-muted">
-                          Source: inventory + issuance
-                        </span>
-                        <span className="rounded-[3px] border border-ink/20 bg-bg px-2 py-1 font-mono text-[10px] uppercase tracking-[0.08em] text-muted">
-                          Confidence: high
-                        </span>
-                      </div>
-                    </div>
-
-                    <div className="rounded-[6px] border-2 border-ink bg-highlight-soft p-4 md:p-5">
-                      <p className="label-mono text-ink">Suggested action</p>
-                      <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-                        Prepare a reorder request for 240 pairs of cut-resistant gloves for Ogun
-                        WH-A. Route to procurement for approval.
-                      </p>
-                      <div className="mt-4 flex items-center justify-between gap-3 border-t border-ink/25 pt-3">
-                        <span className="font-mono text-[10px] uppercase tracking-[0.08em] text-ink/60">
-                          Human approval required
-                        </span>
-                        <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.08em] text-ink">
-                          Draft pending approval
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              <InventoryPreview />
             </div>
           </div>
         </section>
@@ -168,10 +102,9 @@ export default function HomePage() {
         {/* Problem */}
         <section className="section-pad border-b border-ink/20 bg-surface">
           <div className="shell">
-            <SectionLabel index="01" label="The problem" meta="Six operational gaps" />
+            <SectionLabel index="01" label="The problem" />
             <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
               <SectionHeading
-                eyebrow="Where PPE operations break down"
                 title="The gaps between tools become the risk."
                 description="Stock, people, inspections, and purchasing live in different places."
               />
@@ -195,19 +128,11 @@ export default function HomePage() {
         {/* Platform */}
         <section id="platform" className="section-pad scroll-mt-32 border-b-2 border-ink bg-bg">
           <div className="shell">
-            <SectionLabel index="02" label="Platform" meta="Six modules · One operational record" />
-            <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
-              <SectionHeading
-                title="One operational record for the PPE lifecycle."
-                description="Every action is traceable, and modules share the same data."
-              />
-              <div className="hidden pb-1 lg:block">
-                <span className="inline-flex items-center gap-2 rounded-[4px] border-2 border-ink bg-surface px-3 py-2 label-mono text-ink">
-                  <span className="size-1.5 rounded-full border border-ink bg-highlight" aria-hidden="true" />
-                  Connected by design
-                </span>
-              </div>
-            </div>
+            <SectionLabel index="02" label="Platform" />
+            <SectionHeading
+              title="One operational record for the PPE lifecycle."
+              description="Every action is traceable, and modules share the same data."
+            />
 
             <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
               {modules.map(({ code, icon: Icon, title, text }) => (
@@ -237,7 +162,7 @@ export default function HomePage() {
         >
           <div className="stripes-dark absolute inset-0 opacity-40" aria-hidden="true" />
           <div className="relative shell section-pad">
-            <SectionLabel index="03" label="AI intelligence" meta="Human-reviewed outputs" dark />
+            <SectionLabel index="03" label="AI intelligence" dark />
             <div className="grid gap-10 lg:grid-cols-[1.12fr_0.88fr] lg:items-end lg:gap-16">
               <SectionHeading
                 dark
@@ -248,30 +173,17 @@ export default function HomePage() {
                 <p className="font-serif text-[1.55rem] italic leading-snug text-surface/90">
                   “The AI prepares the next action. Your team decides.”
                 </p>
-                <p className="label-mono mt-4 text-surface/60">Operating principle</p>
               </div>
             </div>
 
             <div className="mt-12 grid gap-px overflow-hidden rounded-[10px] border-2 border-surface/25 bg-surface/20 md:grid-cols-2 xl:grid-cols-3">
-              {aiCapabilities.map(({ tag, icon: Icon, title, text }) => (
+              {aiCapabilities.map(({ icon: Icon, title, text }) => (
                 <article key={title} className="bg-ink p-5 md:p-6">
-                  <div className="flex items-center justify-between gap-4">
-                    <Icon size={20} strokeWidth={1.75} className="text-highlight" aria-hidden="true" />
-                    <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-surface/60">
-                      {tag}
-                    </span>
-                  </div>
-                  <h3 className="mt-7 text-[1.1rem] font-bold leading-snug text-surface">{title}</h3>
+                  <Icon size={20} strokeWidth={1.75} className="text-highlight" aria-hidden="true" />
+                  <h3 className="mt-6 text-[1.1rem] font-bold leading-snug text-surface">{title}</h3>
                   <p className="mt-2.5 text-sm leading-relaxed text-surface/60">{text}</p>
                 </article>
               ))}
-            </div>
-
-            <div className="mt-6 flex flex-col gap-2 rounded-[6px] border border-surface/20 bg-surface/5 px-4 py-3 text-xs text-surface/55 sm:flex-row sm:items-center sm:justify-between">
-              <p>Insights support operational decisions. Consequential changes require approval.</p>
-              <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-surface/55">
-                Human-in-the-loop
-              </p>
             </div>
           </div>
         </section>
@@ -279,10 +191,9 @@ export default function HomePage() {
         {/* Industries */}
         <section id="industries" className="section-pad scroll-mt-32 border-b border-ink/20 bg-surface">
           <div className="shell">
-            <SectionLabel index="04" label="Industries" meta="Configurable deployment" />
+            <SectionLabel index="04" label="Industries" />
             <div className="grid gap-10 lg:grid-cols-[0.82fr_1.18fr] lg:gap-16">
               <SectionHeading
-                eyebrow="Where Gadiii fits"
                 title="Built for operations where PPE is not optional."
                 description="Configurable across industries. Initially validated in manufacturing and construction."
               />
@@ -301,7 +212,7 @@ export default function HomePage() {
         {/* Consultation */}
         <section className="section-pad bg-bg">
           <div className="shell">
-            <SectionLabel index="05" label="Consultation" meta="Tailored session" />
+            <SectionLabel index="05" label="Consultation" />
             <div className="grid gap-5 lg:grid-cols-2">
               <div className="card relative overflow-hidden bg-highlight p-7 md:p-9">
                 <p className="label-mono text-ink/70">What to expect</p>
